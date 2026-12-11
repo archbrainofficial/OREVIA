@@ -115,7 +115,7 @@ function CollectionPage() {
                 <Image
                   src={entry.image}
                   alt={entry.name}
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1400ms] group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform [transition-duration:1400ms] group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-clay/85 to-transparent" />
                 <div className="relative flex w-full items-center justify-between p-6">

@@ -31,7 +31,7 @@ export default function JournalTeaser() {
                 <Image
                   src={entry.image}
                   alt={entry.title}
-                  className="h-full w-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]"
+                  className="h-full w-full object-cover transition-transform [transition-duration:1400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]"
                 />
               </div>
               <div className="mt-5 flex items-center gap-3 text-[9px] uppercase tracking-[0.24em] text-muted-foreground">

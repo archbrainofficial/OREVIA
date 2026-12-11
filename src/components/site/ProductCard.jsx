@@ -15,7 +15,7 @@ export default function ProductCard({ product, priority = false }) {
             src={product.image}
             alt={`${product.name} — ${product.subtitle}`}
             loading={priority ? "eager" : "lazy"}
-            className="h-full w-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]"
+            className="h-full w-full object-cover transition-transform [transition-duration:1200ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]"
           />
         </Link>
 
